@@ -1,0 +1,25 @@
+/* --- Thème Star Wars V2 (Force Override) --- */
+
+body {
+    /* On force les variables de couleur du thème */
+    --h1-color: #FFE81F !important;
+    --h2-color: #FFE81F !important;
+    --h3-color: #FFE81F !important;
+    --h4-color: #FFE81F !important;
+    --h5-color: #FFE81F !important;
+    --h6-color: #FFE81F !important;
+    
+    /* Couleur des liens */
+    --link-color: #4BD5EE !important;
+    --link-external-color: #4BD5EE !important;
+}
+
+/* Sécurité supplémentaire pour le mode Édition */
+.cm-header {
+    color: #FFE81F !important;
+}
+
+/* Sécurité pour le mode Lecture */
+h1, h2, h3, h4, h5, h6 {
+    color: #FFE81F !important;
+}

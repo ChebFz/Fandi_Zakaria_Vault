@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "6dc4c4d71c52aff0",
+    "type": "split",
+    "children": [
+      {
+        "id": "2bcc77e9669c7cee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32670363021b1803",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "20_Technique/Dépôt du document sur GitHub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dépôt du document sur GitHub"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fed5fba09c974492",
+    "type": "split",
+    "children": [
+      {
+        "id": "769937d8b34ea057",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32cc1beb56d2dba0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "50d0eacf65046596",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "6436888e62456751",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "646aac1182ee9eb9",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad36341e1c3ace54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c6d2b888b396e78",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "20_Technique/Dépôt du document sur GitHub.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour Dépôt du document sur GitHub"
+            }
+          },
+          {
+            "id": "a1a16f2138211927",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "20_Technique/Templates/T_Oeuvre.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from T_Oeuvre"
+            }
+          },
+          {
+            "id": "d2832da031351e86",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "be3cbd4e25246f1b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a5390999583b2373",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "20_Technique/Templates/T_Oeuvre.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of T_Oeuvre"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "templater-obsidian:Templater": false,
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Create new base": false,
+      "obsidian-import-json:JSON/CSV Importer": false
+    }
+  },
+  "active": "32670363021b1803",
+  "lastOpenFiles": [
+    "00_Méta/Index.md",
+    "20_Technique/Dépôt du document sur GitHub.md",
+    "10_Univers/Films/01_Star Wars Episode IV.md",
+    "10_Univers/Films/11_The Mandalorian.md",
+    "10_Univers/Films/12_Star Wars Episode IX.md",
+    "10_Univers/Films/13_Obi-Wan Kenobi.md",
+    "10_Univers/Films/14_Andor.md",
+    "10_Univers/Films/15_Ahsoka.md",
+    "10_Univers/Personnages et Factions/Rey.md",
+    "10_Univers/Personnages et Factions/Sith.md",
+    "10_Univers/Grande Chronologie.canvas",
+    "20_Technique/Templates/T_Oeuvre.md",
+    "30_Ressources/Modèles/Modèle personnage et faction.md",
+    "30_Ressources/Modèles/Modèle film.md",
+    "40_Documentation/Documentation Technique.md",
+    "40_Documentation/Journal de bord.md",
+    "99_Présentation/Presentation_Projet.md",
+    "30_Ressources/Guide Chronologie.md",
+    "10_Univers/Personnages et Factions/Nouvelle République.md",
+    "30_Ressources/Modèles",
+    "10_Univers/Personnages et Factions/République Galactique.md",
+    "10_Univers/Personnages et Factions/Palpatine.md",
+    "10_Univers/Personnages et Factions/Obi-Wan Kenobi.md",
+    "10_Univers/Personnages et Factions/Luke Skywalker.md",
+    "10_Univers/Personnages et Factions/Kylo Ren.md",
+    "10_Univers/Personnages et Factions/Jedi.md",
+    "10_Univers/Personnages et Factions/Empire Galactique.md",
+    "10_Univers/Personnages et Factions/Dark Vador.md",
+    "10_Univers/Personnages et Factions",
+    "Rewards",
+    "10_Univers/Films",
+    "20_Technique/data.json",
+    "20_Technique/Nouveau Document texte.txt",
+    "20_Technique/starwars_data.csv",
+    "20_Technique/Templates",
+    "99_Présentation",
+    "40_Documentation"
+  ]
+}

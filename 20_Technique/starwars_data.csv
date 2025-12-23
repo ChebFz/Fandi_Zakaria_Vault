@@ -1,0 +1,16 @@
+type;title;date;image_url;chronology_univers
+Film;Star Wars: Episode I - La Menace fantôme;1999;https://image.tmdb.org/t/p/w500/6wkfovpn7Eq8dDeng7zCBSCeY6l.jpg;32 BBY
+Film;Star Wars: Episode II - L'Attaque des clones;2002;https://image.tmdb.org/t/p/w500/oZNPzxqM2s5DyVWab09NTfScItP.jpg;22 BBY
+Film;Star Wars: Episode III - La Revanche des Sith;2005;https://image.tmdb.org/t/p/w500/xfSAoBEm9MNBamlIdYMapsoNanH.jpg;19 BBY
+Film;Solo: A Star Wars Story;2018;https://image.tmdb.org/t/p/w500/3IBSp7c7y9QeW4F3t9ld4q5Lh3Z.jpg;10 BBY
+Film;Rogue One: A Star Wars Story;2016;https://image.tmdb.org/t/p/w500/qjiskwlV1qQzRCjpV0cL9pRYF17.jpg;0 BBY
+Film;Star Wars: Episode IV - Un nouvel espoir;1977;https://image.tmdb.org/t/p/w500/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg;0 BBY
+Film;Star Wars: Episode V - L'Empire contre-attaque;1980;https://image.tmdb.org/t/p/w500/7BuH8itoDDemLo6YWWqUEDpqAbh.jpg;3 ABY
+Film;Star Wars: Episode VI - Le Retour du Jedi;1983;https://image.tmdb.org/t/p/w500/mDCQ9Z3eOEkvQSEYdyU7d4d4Xk.jpg;4 ABY
+Film;Star Wars: Episode VII - Le Réveil de la Force;2015;https://image.tmdb.org/t/p/w500/wqnLHzBxNsLvS2K0p3AL8qFha9A.jpg;34 ABY
+Film;Star Wars: Episode VIII - Les Derniers Jedi;2017;https://image.tmdb.org/t/p/w500/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg;34 ABY
+Film;Star Wars: Episode IX - L'Ascension de Skywalker;2019;https://image.tmdb.org/t/p/w500/db32LaOibwEliAmSL2jjDF6oDdj.jpg;35 ABY
+Serie;The Mandalorian;2019;https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg;9 ABY
+Serie;Obi-Wan Kenobi;2022;https://image.tmdb.org/t/p/w500/qJRB789ceLrylAWNRrHHQKcY02c.jpg;9 BBY
+Serie;Andor;2022;https://image.tmdb.org/t/p/w500/59SVNwSmVqz7t8Q9PzT6P0W7gB.jpg;5 BBY
+Serie;Ahsoka;2023;https://image.tmdb.org/t/p/w500/laCJxobHoPVaLQTKxc14Y2zV64J.jpg;9 ABY
